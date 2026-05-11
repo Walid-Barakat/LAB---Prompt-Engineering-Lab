@@ -1,0 +1,10 @@
+task,runs,ok_runs,error_runs,unique_outputs,exact_consistency_pct,format_adherence_pct
+sentiment_v1,15,15,0,9,46.67,0.0
+product_v1,15,15,0,15,6.67,100.0
+extraction_v1,15,15,0,9,26.67,0.0
+sentiment_v2,15,15,0,1,100.0,100.0
+product_v2,15,15,0,13,13.33,100.0
+extraction_v2,15,15,0,1,100.0,100.0
+sentiment_v3,15,15,0,1,100.0,100.0
+product_v3,15,15,0,15,6.67,86.67
+extraction_v3,15,15,0,2,93.33,100.0

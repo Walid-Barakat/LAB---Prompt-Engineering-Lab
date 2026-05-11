@@ -1,0 +1,91 @@
+run,prompt,response
+1,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+2,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item number:** #12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+3,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","- **Order/item number:** 12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+4,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+5,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item number:** 12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+6,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+7,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345  
+- **Order date:** March 15th  
+- **Delivery experience:** Fast  
+- **Packaging condition:** Damaged"
+8,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item number:** 12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+9,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item number:** 12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+10,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order/item number:** 12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+11,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item number:** 12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+12,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345
+- **Order date:** March 15th
+- **Delivery feedback:** Fast
+- **Packaging feedback:** Damaged
+
+If you want, I can also format this as JSON or a table."
+13,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345
+- **Order date:** March 15th
+- **Delivery feedback:** Fast
+- **Packaging feedback:** Damaged"
+14,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item number:** #12345  
+- **Order date:** March 15th  
+- **Delivery feedback:** Fast  
+- **Packaging feedback:** Damaged"
+15,"Extract information from this customer feedback: ""I ordered item #12345 on March 15th. The delivery was fast but the packaging was damaged.""","Here’s the extracted information:
+
+- **Order item:** #12345  
+- **Order date:** March 15th  
+- **Delivery:** Fast  
+- **Packaging condition:** Damaged"

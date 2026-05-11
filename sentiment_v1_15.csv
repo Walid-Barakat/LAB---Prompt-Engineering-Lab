@@ -1,0 +1,22 @@
+run,prompt,response
+1,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+2,"Classify this customer message: ""I love this product! It's exactly what I needed.""","**Classification:** Positive sentiment / Praise
+
+The customer expresses strong satisfaction and approval of the product."
+3,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+4,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+5,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Category: Positive Feedback / Praise**
+6,"Classify this customer message: ""I love this product! It's exactly what I needed.""",Positive sentiment
+7,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+8,"Classify this customer message: ""I love this product! It's exactly what I needed.""",Sentiment: **Positive**
+9,"Classify this customer message: ""I love this product! It's exactly what I needed.""","**Classification:** Positive sentiment
+
+The customer expresses clear satisfaction and enthusiasm about the product."
+10,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Category:** Positive feedback / Satisfaction
+11,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+12,"Classify this customer message: ""I love this product! It's exactly what I needed.""","**Classification:** Positive sentiment / Praise
+
+The customer expresses clear satisfaction and appreciation for the product."
+13,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+14,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Sentiment:** Positive
+15,"Classify this customer message: ""I love this product! It's exactly what I needed.""",**Classification: Positive sentiment**
